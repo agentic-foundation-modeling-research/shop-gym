@@ -161,4 +161,4 @@ requires the repository secret `CLA_TOKEN`.
 ## License
 
 By contributing you agree that your contributions are licensed under
-the project's [MIT License](./LICENSE).
+the project's [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE).

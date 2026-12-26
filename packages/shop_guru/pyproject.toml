@@ -9,7 +9,7 @@ description = "ShopGuru: automated dataset generation for shopping LLM agent eva
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [{ name = "ShopGym" }]
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 dependencies = [
   "pydantic>=2.8",
   "agentlab==0.4.2",
