@@ -9,7 +9,7 @@ description = "Plan + Exec harness: runtime-agnostic engine for orchestrating LL
 readme = "README.md"
 requires-python = ">=3.12"
 authors = [{ name = "ShopGym" }]
-license = { text = "MIT" }
+license = { text = "LicenseRef-MITNC-1.0" }
 dependencies = [
   "pydantic>=2.8",
   "python-dotenv>=1.0",
